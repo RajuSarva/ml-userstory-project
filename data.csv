@@ -1,0 +1,6 @@
+Title,Description,Tag
+Fix login bug,User not able to login with wrong password,bug
+Add dark mode,Switch to dark theme UI,feature
+Improve performance,Make loading faster,performance
+Add search bar,Search feature on homepage,enhancement
+Change layout,Homepage layout revamp,UI
