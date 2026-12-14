@@ -10,7 +10,8 @@ import os
 app = FastAPI()
 templates = Jinja2Templates(directory="templates")
 
-client = MongoClient("mongodb://localhost:27017/")
+MONGO_URL = os.getenv("MONGO_URL", "mongodb://localhost:27017/")
+client = MongoClient(MONGO_URL)
 db = client["user_story_db"]
 collection = db["user_stories"]
 
